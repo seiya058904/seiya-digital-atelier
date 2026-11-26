@@ -7,5 +7,5 @@
 - Verify UI/routing changes in a real browser against both local-root and `/seiya-digital-atelier` GitHub Pages prefix.
 
 ## Implementation & Git Boundaries
-- Preserve static export structure and checked-in `assets/`; keep `work-card-guard.js` disabling narrow to its tested destinations; do not add dependencies or rewrite generated HTML/assets for unrelated changes.
-- Use conventional commit prefixes (`fix:`, `docs:`). Never use reset/restore/clean or force-push; commit, merge, push, and deploy require explicit task authorization.
+- Preserve static export structure and checked-in `assets/`; keep `work-card-guard.js` disabling narrow to its tested destinations; do not rewrite generated HTML/assets for unrelated changes.
+- Use conventional commit prefixes (`fix:`, `docs:`). Never use reset/restore/clean or force-push; local commits also require explicit task authorization.
