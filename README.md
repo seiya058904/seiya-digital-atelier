@@ -168,10 +168,11 @@ node --test "test/*.test.cjs"
 An optional browser/startup check is also present:
 
 ```powershell
+$env:NODE_PATH = "<path-to-playwright-node_modules>"
 node scripts/verify-startup.cjs
 ```
 
-The browser check requires an available Playwright/Chromium environment and exercises both narrow and desktop views. Do not describe it as passing unless it has actually been run against the intended version.
+The browser check requires an external Playwright/Chromium install resolved via `NODE_PATH` (this static export has no `package.json` or local `node_modules`) and exercises both narrow and desktop views. Do not describe it as passing unless it has actually been run against the intended version.
 
 ### Preservation boundary
 

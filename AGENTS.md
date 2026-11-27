@@ -3,7 +3,7 @@
 ## Runtime & Verification
 - Self-contained static Framer export (no `package.json`, build, lint, or type-check step).
 - Local route-aware server: `python server.py` (`http://127.0.0.1:8787/`, optional port arg).
-- Automated tests: `node --test test/work-card-guard.test.cjs test/route-links.test.cjs test/route-activation.test.cjs test/cms-compat.test.cjs test/page-metadata.test.cjs`.
+- Automated tests: `node --test test/work-card-guard.test.cjs test/route-links.test.cjs test/route-activation.test.cjs test/route-assets.test.cjs test/cms-compat.test.cjs test/page-metadata.test.cjs`.
 - Verify UI/routing changes in a real browser against both local-root and `/seiya-digital-atelier` GitHub Pages prefix.
 
 ## Implementation & Git Boundaries
