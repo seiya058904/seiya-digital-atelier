@@ -1,21 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="cover-title cover-desc">
-  <title id="cover-title">seiya-digital-atelier — illustrated project cover</title>
-  <desc id="cover-desc">A studio for ideas made visible. A decorative vector illustration accompanies the project title.</desc>
-  <rect width="1200" height="360" rx="24" fill="#F3EFE5"/>
-  <path d="M56 70h38" stroke="#A14930" stroke-width="4" stroke-linecap="round"/>
-  <text x="110" y="76" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#A14930" letter-spacing="2">SELECTED WORK / QUIET EXPLORATION</text>
-  <text x="56" y="174" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#284845" letter-spacing="0">DIGITAL ATELIER</text>
-  
-  <text x="58" y="220" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#284845" letter-spacing="0">A studio for ideas made visible.</text>
-  <text x="58" y="315" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#A14930" letter-spacing="2">WORK · ABOUT · A PRACTICE IN MOTION</text>
-  <g transform="translate(745 32)">
-  <path d="M30 45h314M30 113h314M30 181h314M30 249h314M54 22v273M122 22v273M190 22v273M258 22v273M326 22v273" stroke="#D9D0C0"/>
-  <path d="M75 92L229 46L306 207L153 254Z" fill="#D4DFE0"/>
-  <path d="M75 92l126 25 28-71Z" fill="#1E6369"/>
-  <path d="M201 117l105 90-153 47Z" fill="#638E8C"/>
-  <path d="M75 92l78 162 48-137Z" fill="#A7C0BA"/>
-  <path d="M201 117l28-71 77 161Z" fill="#F8F4EB"/>
-  <circle cx="75" cy="92" r="5" fill="#BF4C2A"/><circle cx="306" cy="207" r="5" fill="#BF4C2A"/>
-  <path d="M27 272h94M27 272v-39" stroke="#BF4C2A" stroke-width="2"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Digital Atelier</title>
+<desc id="desc">A folded paper study under construction on a drafting grid.</desc>
+<defs>
+</defs>
+<rect x="0" y="0" width="1200" height="520" rx="0" fill="#ece6da"/>
+<path fill="none" d="M630 0v440M576 0h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M684 0v440M576 54h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M738 0v440M576 108h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M792 0v440M576 162h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M846 0v440M576 216h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M900 0v440M576 270h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M954 0v440M576 324h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M1008 0v440M576 378h624" stroke="#c6bdad" stroke-width="1"/>
+<path fill="none" d="M1062 0v440M576 432h624" stroke="#c6bdad" stroke-width="1"/>
+<circle cx="865" cy="218" r="192" fill="none" stroke="#958e82" stroke-width="1"/>
+<path fill="#023b39" d="M675 108L1047 20L918 184L1078 325L701 389Z"/>
+<path fill="#90b7af" d="M675 108L918 184L701 389Z"/>
+<path fill="#477673" d="M918 184L1078 325L701 389Z"/>
+<path fill="#c6dac9" d="M675 108L838 232L701 389Z"/>
+<path fill="none" d="M675 108L1078 325L1047 20L701 389Z" stroke="#ed4822" stroke-width="2"/>
+<circle cx="675" cy="108" r="7" fill="#ed4822"/>
+<circle cx="1047" cy="20" r="7" fill="#ed4822"/>
+<circle cx="701" cy="389" r="7" fill="#ed4822"/>
+<circle cx="1078" cy="325" r="7" fill="#ed4822"/>
+<text x="52" y="196" fill="#023b39" font-family="Georgia,serif" font-size="122" >Digital</text>
+<text x="48" y="323" fill="#023b39" font-family="Arial Black,Arial,sans-serif" font-size="137" font-weight="900" letter-spacing="-5" >Atelier</text>
+<rect x="60" y="68" width="67" height="10" rx="0" fill="#ed4822"/>
 </svg>

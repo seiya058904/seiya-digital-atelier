@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://seiya058904.github.io/seiya-digital-atelier/">
-    <img src="docs/readme-cover.svg" width="100%" alt="DIGITAL ATELIER — illustrated project cover" />
+    <img src="docs/readme-cover.svg" width="100%" alt="Digital Atelier — A folded paper study under construction on a drafting grid." />
   </a>
 </p>
 
